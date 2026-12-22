@@ -75,5 +75,4 @@
 #     st.success(f"ยอดชำระ{total:,}บาท")
 # st.caption("Croissant House")
 
-from google.colab import files
 files.download("003.py")
