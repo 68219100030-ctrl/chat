@@ -74,5 +74,3 @@
 # 
 #     st.success(f"ยอดชำระ{total:,}บาท")
 # st.caption("Croissant House")
-
-files.download("003.py")
